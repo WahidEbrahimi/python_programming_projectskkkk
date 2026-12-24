@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Word Chain</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Word Chain</h1>
+    <p>Take turns entering a word that starts with the last letter of the previous word.</p>
+
+    <h2 id="turn">Player 1's turn</h2>
+    <p>Start with any word.</p>
+
+    <form id="wordForm">
+      <label for="wordInput">Your word</label>
+      <input id="wordInput" type="text" autocomplete="off" required>
+      <button type="submit">Play word</button>
+    </form>
+
+    <p id="message" aria-live="polite"></p>
+    <h2>Words played</h2>
+    <ol id="wordList"></ol>
+
+    <button id="restartButton" type="button">Restart game</button>
+  </main>
+</body>
+</html>

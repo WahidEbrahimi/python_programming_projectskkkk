@@ -1,0 +1,99 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: #eef5f0;
+  color: #20352b;
+  font-family: Arial, sans-serif;
+}
+
+main {
+  width: min(600px, 100%);
+  padding: 32px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 12px 35px #20352b18;
+}
+
+h1 {
+  margin-top: 0;
+  color: #167454;
+}
+
+p {
+  line-height: 1.5;
+}
+
+#turn {
+  margin-top: 28px;
+}
+
+#wordForm {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: end;
+  margin-top: 20px;
+}
+
+label {
+  width: 100%;
+  font-weight: bold;
+}
+
+input {
+  flex: 1;
+  min-width: 180px;
+  padding: 12px;
+  border: 1px solid #bdcfc3;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+button {
+  padding: 12px 16px;
+  border: 0;
+  border-radius: 8px;
+  background: #167454;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #105b41;
+}
+
+#restartButton {
+  margin-top: 20px;
+  background: #e7f1ea;
+  color: #20352b;
+}
+
+#message {
+  min-height: 24px;
+  color: #a13d35;
+  font-weight: bold;
+}
+
+#wordList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 0;
+  list-style: none;
+}
+
+#wordList li {
+  padding: 8px 12px;
+  border-radius: 20px;
+  background: #e7f4ed;
+  color: #167454;
+  font-weight: bold;
+}
